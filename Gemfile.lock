@@ -117,7 +117,7 @@ GEM
     nenv (0.3.0)
     newrelic_rpm (10.9.1)
       logger
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.19.5)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -135,7 +135,7 @@ GEM
       method_source (~> 1.0)
       reline (>= 0.6.0)
     public_suffix (7.0.5)
-    puma (8.0.2)
+    puma (8.0.4)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.8)
